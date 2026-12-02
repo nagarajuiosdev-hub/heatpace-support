@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get HeatPace</title>
+<meta name="description" content="HeatPace: heat, cold and air quality safety, water reminders and safe breaks. Free on iPhone and Android.">
+<meta property="og:title" content="HeatPace: Heat & Hydration">
+<meta property="og:description" content="Heat, cold and air quality risk where you are, water reminders and safe breaks. Free, no account, no ads.">
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; background: #fff4ee; color: #222; }
+  @media (prefers-color-scheme: dark) { body { background: #1d1714; color: #f3ece8; } }
+  main { max-width: 420px; margin: 0 auto; padding: 48px 20px; text-align: center; }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  p { line-height: 1.5; }
+  a.btn { display: block; margin: 14px 0; padding: 14px; border-radius: 14px; background: #e8501f; color: #fff; text-decoration: none; font-weight: 600; font-size: 17px; }
+  a.btn.alt { background: #2f6fd6; }
+  small { opacity: .7; }
+</style>
+</head>
+<body>
+<main>
+  <h1>HeatPace</h1>
+  <p>Heat, cold and air quality risk where you are, water reminders and safe work breaks. Free, no account, no ads.</p>
+  <a class="btn" id="ios" href="https://apps.apple.com/app/id6827144046">Download on the App Store (iPhone)</a>
+  <a class="btn alt" id="android" href="https://play.google.com/store/apps/details?id=com.findlogics.heatpace">Get it on Google Play (Android)</a>
+  <p><small><a href="index.html">Support</a> · <a href="privacy-policy.html">Privacy policy</a></small></p>
+</main>
+<script>
+  // Send phones straight to their store; other devices see both buttons. Nothing is recorded.
+  var ua = navigator.userAgent || "";
+  if (/iPhone|iPad|iPod/i.test(ua)) location.replace(document.getElementById("ios").href);
+  else if (/Android/i.test(ua)) location.replace(document.getElementById("android").href);
+</script>
+</body>
+</html>
